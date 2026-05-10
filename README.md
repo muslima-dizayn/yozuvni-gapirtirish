@@ -1,0 +1,1 @@
+# yozuvni-gapirtirish
